@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-label="FinFlow AI personal finance dashboard illustration">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#1D2140"/></linearGradient>
+  <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#A58BFF"/><stop offset="1" stop-color="#6A5CF4"/></linearGradient>
+  <linearGradient id="area" x2="0" y2="1"><stop stop-color="#8A75FF" stop-opacity=".45"/><stop offset="1" stop-color="#8A75FF" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#A6A4FF" stroke-opacity=".07"/></pattern>
+  <clipPath id="clip"><rect width="1000" height="340" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="340" fill="url(#bg)"/><rect width="1000" height="340" fill="url(#grid)"/>
+<circle cx="887" cy="25" r="157" fill="#785BFF" opacity=".07"><animate attributeName="opacity" values=".05;.12;.05" dur="6s" repeatCount="indefinite"/></circle>
+<g transform="translate(48 43)">
+  <rect width="47" height="47" rx="14" fill="url(#accent)"/>
+  <path d="M12 29l8-10 7 6 9-13" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="12" r="3" fill="#5EF2CA"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="48" y="151" font-size="54" font-weight="700" fill="#F4F6FA" letter-spacing="-2">FinFlow AI</text>
+  <text x="50" y="184" font-size="20" fill="#B8C1D8">Personal finance intelligence</text>
+  <text x="50" y="220" font-size="15" fill="#A2ADC1">Track spending. Grow savings. Stay informed.</text>
+  <g transform="translate(49 253)" font-size="12" font-weight="600">
+    <rect width="98" height="30" rx="15" fill="#252944"/><circle cx="15" cy="15" r="4" fill="#36D6B1"/><text x="26" y="20" fill="#D6DDF0">Local-first</text>
+    <rect x="108" width="83" height="30" rx="15" fill="#252944"/><text x="125" y="20" fill="#D6DDF0">Offline</text>
+    <rect x="201" width="78" height="30" rx="15" fill="#252944"/><text x="219" y="20" fill="#D6DDF0">Android</text>
+  </g>
+</g>
+<g transform="translate(530 27)">
+  <rect x="5" y="7" width="416" height="294" rx="23" fill="#080C18" opacity=".7"/>
+  <rect width="416" height="294" rx="23" fill="#151D30" stroke="#394260"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="22" y="31" fill="#A2ADC1" font-size="12">FINANCIAL OVERVIEW</text>
+    <circle cx="388" cy="26" r="5" fill="#36D6B1"><animate attributeName="opacity" values="1;.45;1" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="22" y="72" fill="#F4F6FA" font-size="30" font-weight="700">₹ 24,680</text>
+    <text x="23" y="94" fill="#A2ADC1" font-size="13">Monthly savings</text>
+    <rect x="22" y="111" width="372" height="5" rx="2.5" fill="#303950"/>
+    <rect x="22" y="111" width="276" height="5" rx="2.5" fill="#36D6B1"/>
+    <text x="22" y="148" fill="#DCE2F0" font-size="14" font-weight="600">Cash flow</text>
+    <text x="394" y="148" fill="#A2ADC1" font-size="11" text-anchor="end">6 months</text>
+  </g>
+  <g stroke="#313A53" stroke-width="1"><path d="M22 170H394M22 196H394M22 222H394M22 248H394"/></g>
+  <path d="M22 237C45 235 58 217 82 221S119 233 145 205S176 197 199 201S233 179 259 185S288 191 313 171S360 185 394 164V255H22Z" fill="url(#area)"/>
+  <path id="line" d="M22 237C45 235 58 217 82 221S119 233 145 205S176 197 199 201S233 179 259 185S288 191 313 171S360 185 394 164" fill="none" stroke="#9B83FF" stroke-width="3" stroke-linecap="round"/>
+  <circle r="4" fill="#61E5C1"><animateMotion dur="7s" repeatCount="indefinite" path="M22 237C45 235 58 217 82 221S119 233 145 205S176 197 199 201S233 179 259 185S288 191 313 171S360 185 394 164"/></circle>
+  <g fill="#A2ADC1" font-family="Segoe UI,Arial,sans-serif" font-size="10"><text x="22" y="275">JAN</text><text x="94" y="275">FEB</text><text x="168" y="275">MAR</text><text x="242" y="275">APR</text><text x="316" y="275">MAY</text><text x="375" y="275">JUN</text></g>
+</g>
+</g></svg>
